@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://micindev.github.io/bao/sitemap.xml

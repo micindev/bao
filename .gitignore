@@ -1,0 +1,5 @@
+# Source design files & local helper scripts (not deployed to GitHub Pages)
+*.psd
+*.figcraft
+Open BAO.command
+.DS_Store
